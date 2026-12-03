@@ -1,0 +1,17 @@
+# lex and yacc generated artifacts
+lex.yy.c
+y.tab.c
+y.tab.h
+*.tab.c
+*.tab.h
+y.output
+*.output
+
+# generate c artifacts
+*.o
+*.out
+a.out
+
+# generated xsm files
+*.xsm
+
