@@ -1,5 +1,8 @@
-hello my name is silc.
- nitc 
-    how is  compiler engineering   from
-
-nitc
+1. hello my name is silc.
+2. nitc 
+3.    how is  compiler engineering   from
+4. 
+5. nitc
+6. 190.828
+7. 1900
+8. 1900.00.00
