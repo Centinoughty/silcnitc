@@ -1,8 +1,10 @@
 1. hello my name is silc.
 2. nitc 
-3.    how is  compiler engineering   from
+3.    how is  compiler engineering   app
 4. 
-5. nitc
+5. Axe
 6. 190.828
 7. 1900
 8. 1900.00.00
+9. anen
+10. Axy
