@@ -1,3 +1,6 @@
+# dev environment
+.vscode/
+
 # lex and yacc generated artifacts
 lex.yy.c
 y.tab.c
