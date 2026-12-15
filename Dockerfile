@@ -1,7 +1,8 @@
 FROM ubuntu:20.04
 
-RUN apt-get update \
-    && apt-get install -y bison flex libreadline-dev libc6-dev libfl-dev wget vim make gcc curl git build-essential gdb
+RUN DEBIAN_FRONTEND=noninteractive apt-get update \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y bison flex libreadline-dev libc6-dev libfl-dev wget vim make gcc curl git build-essential gdb \
+    && rm -rf /var/lib/apt/lists/*
 
 RUN useradd -m expl
 USER expl
