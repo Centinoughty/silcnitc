@@ -7,10 +7,10 @@
 %}
 
 %union {
-    char ch;
+    char *s;
 }
 
-%token <ch> LETTER
+%token <s> VAR
 
 %left '+' '-'
 %left '*' '/'
@@ -20,12 +20,12 @@
 start : expr '\n' { printf("\n"); exit(1); }
       ;
 
-expr  : expr '+' expr { printf("+"); }
-      | expr '-' expr { printf("-"); }
-      | expr '*' expr { printf("*"); }
-      | expr '/' expr { printf("/"); }
+expr  : expr '+' expr { printf("+ "); }
+      | expr '-' expr { printf("- "); }
+      | expr '*' expr { printf("* "); }
+      | expr '/' expr { printf("/ "); }
       | '(' expr ')'  { /* skip */ }
-      | LETTER        { printf("%c", $1); }
+      | VAR           { printf("%s ", $1); }
       ;
 
 %%

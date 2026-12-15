@@ -4,10 +4,10 @@
 
 %%
 
-[a-zA-Z] { yylval.ch = yytext[0]; return LETTER; }
-[ \t]+   { /* skip */ }
-\n       { return '\n'; }
-.        { return yytext[0]; }
+[a-zA-Z]+ { yylval.s = yytext; return VAR; }
+[ \t]+    { /* skip */ }
+\n        { return '\n'; }
+.         { return yytext[0]; }
 
 %%
 
